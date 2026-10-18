@@ -14,8 +14,5 @@ Final-year **Computer Engineering** student focused on **defensive security (blu
 ### 🚧 In progress
 - **AI-assisted SIEM** (capstone project) — alert triage and anomaly detection on top of a SIEM pipeline.
 
-### 📜 Background
-Cisco *Introduction to Cybersecurity* · Turkcell *Temel Network* · *Siber Vatan* program
-
 ---
-*Bilgisayar mühendisliği son sınıf · Network security & blue team · CCNA hazırlığı*
+*Bilgisayar mühendisliği son sınıf · Network security & blue team 
