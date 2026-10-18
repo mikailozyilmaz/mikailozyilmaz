@@ -3,7 +3,7 @@
 Final-year **Computer Engineering** student focused on **defensive security (blue team)** and **network security** — with AI as a force-multiplier in the toolkit.
 
 - 🛡️ **Focus:** network security, SIEM/detection engineering, packet & traffic analysis
-- 🎯 **Goal:** network security engineer · currently preparing for **CCNA**
+- 🎯 **Goal:** network security engineer 
 - 🧰 **Foundation:** Linux, networking, Python (intermediate), Wazuh, Wireshark/tshark
 - 🤖 **Also exploring:** applying AI/LLMs to security workflows (triage, log analysis)
 
