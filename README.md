@@ -2,8 +2,7 @@
 
 Final-year Computer Engineering student focused on defensive security and network security.
 
-- Focus: network security, SIEM and detection engineering, traffic analysis
-- Tools: Linux, networking, Wazuh, Wireshark/tshark
+- Focus: network security, SIEM and detection engineering, traffic analysis, AI
 - Also exploring: AI/LLMs in security workflows (triage, log analysis)
 
 ### Labs
