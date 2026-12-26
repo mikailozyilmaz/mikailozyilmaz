@@ -3,7 +3,7 @@
 Final-year Computer Engineering student focused on defensive security and network security.
 
 - Focus: network security, SIEM and detection engineering, traffic analysis, AI
-- Also exploring: AI/LLMs in security workflows (triage, log analysis)
+- Also exploring: AI/LLMs in security workflows
 
 ### Labs
 - **[wazuh-siem-brute-force-lab](https://github.com/mikailozyilmaz/wazuh-siem-brute-force-lab)** — Wazuh SIEM/XDR deployment with a custom rule detecting Windows RDP brute-force (Event ID 4625, MITRE ATT&CK T1110), validated in an isolated 3-VM lab.
